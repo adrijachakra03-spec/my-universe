@@ -1,16 +1,66 @@
-# React + Vite
+# 🌌 my-universe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### An Experimental Interactive 3D Universe
 
-Currently, two official plugins are available:
+What if interacting with a digital environment could feel more natural, intuitive, and immersive?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**my-universe** is an experimental 3D experience exploring multimodal human-computer interaction through visual environments, hand gestures, and voice.
 
-## React Compiler
+The project is inspired by the continuous relationship between:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Perception → Cognition → Action**
 
-## Expanding the ESLint configuration
+We perceive our surroundings, process information, and act. Our actions then change the environment, creating new information to perceive.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I wanted to explore how this feedback loop could translate into an interactive digital experience.
+
+## ✨ Features
+
+- Procedurally generated 3D planets.
+- Custom GLSL shaders and animated planetary surfaces.
+- Real-time hand tracking.
+- Pinch-based interactions.
+- Voice-controlled planet selection.
+- Dynamic cosmic environments and visual transitions.
+
+## 🛠️ Tech Stack
+
+- React
+- Vite
+- Three.js
+- React Three Fiber
+- MediaPipe
+- JavaScript
+- GLSL
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/adrijachakra03-spec/my-universe.git
+cd my-universe
+npm install
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 🔬 The Idea Behind the Project
+
+This project is an ongoing exploration of how digital interfaces can move beyond conventional mouse-and-keyboard interactions.
+
+Rather than treating interaction as a one-way command, I am interested in exploring it as a continuous feedback loop between a person and their digital environment.
+
+## 🧪 Current Status
+
+This is an experimental work in progress. New interaction methods, visual experiences, and refinements are still being explored.
+
+## 🌱 What's Next?
+
+- Exploring gaze-based interaction.
+- Improving multimodal interaction.
+- Refining gesture recognition and responsiveness.
+- Expanding the interactive universe.
+
+---
+
+**Built as an experiment in creative coding and human-computer interaction.**
