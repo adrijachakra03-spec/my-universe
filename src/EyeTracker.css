@@ -1,0 +1,146 @@
+
+.eye-status {
+  position: fixed;
+  top: 115px;
+  left: 22px;
+  z-index: 99999;
+
+  min-width: 190px;
+  padding: 13px 16px;
+
+  color: #d9faff;
+  background: rgba(5, 12, 28, 0.88);
+
+  border: 1px solid rgba(65, 220, 255, 0.35);
+  border-radius: 12px;
+
+  box-shadow:
+    0 0 20px rgba(0, 210, 255, 0.08),
+    inset 0 0 15px rgba(0, 210, 255, 0.04);
+
+  font-family: monospace;
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+
+.eye-status-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 10px;
+  color: #8ceaff;
+}
+
+.eye-status-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffad42;
+}
+
+.eye-status-indicator.active {
+  background: #42f5ff;
+  box-shadow: 0 0 10px #42f5ff;
+}
+
+.eye-status-main {
+  margin-top: 9px;
+  font-size: 12px;
+  color: white;
+}
+
+.eye-coordinates {
+  margin-top: 7px;
+  font-size: 10px;
+  color: #65dfff;
+}
+
+/* GAZE RETICLE */
+
+.gaze-reticle {
+  position: fixed;
+  width: 46px;
+  height: 46px;
+
+  transform: translate(-50%, -50%);
+
+  z-index: 99998;
+  pointer-events: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gaze-outer-ring {
+  position: absolute;
+  inset: 0;
+
+  border: 1px solid rgba(65, 230, 255, 0.85);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 12px rgba(0, 220, 255, 0.5),
+    inset 0 0 10px rgba(0, 220, 255, 0.2);
+
+  animation: gazePulse 1.8s ease-in-out infinite;
+}
+
+.gaze-inner-ring {
+  position: absolute;
+
+  width: 24px;
+  height: 24px;
+
+  border: 1px solid #8af5ff;
+  border-radius: 50%;
+}
+
+.gaze-core {
+  position: absolute;
+
+  width: 6px;
+  height: 6px;
+
+  background: white;
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 8px #42eaff,
+    0 0 18px #00cfff;
+}
+
+.gaze-crosshair {
+  position: absolute;
+  background: rgba(120, 240, 255, 0.8);
+}
+
+.gaze-crosshair.horizontal {
+  width: 58px;
+  height: 1px;
+}
+
+.gaze-crosshair.vertical {
+  width: 1px;
+  height: 58px;
+}
+
+@keyframes gazePulse {
+  0%, 100% {
+    transform: scale(0.85);
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+.eye-status {
+  pointer-events: auto !important;
+}
+
+.eye-status-header {
+  pointer-events: auto !important;
+  cursor: move !important;
+}

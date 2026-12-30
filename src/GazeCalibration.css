@@ -1,0 +1,35 @@
+
+.gaze-calibration-start {
+  position: fixed;
+  top: 22px;
+  left: 22px;
+  right: auto;
+  z-index: 1200;
+  padding: 11px 18px;
+  border: 1px solid rgba(160, 130, 255, 0.5);
+  border-radius: 30px;
+  background: rgba(25, 15, 48, 0.85);
+  color: #e8d9ff;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+}
+
+.gaze-calibration-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(5, 3, 15, 0.94);
+  color: white;
+  font-family: sans-serif;
+}
+
+.gaze-calibration-success {
+  position: fixed;
+  top: 75px;
+  left: 22px;
+  right: auto;
+  z-index: 1200;
+  color: #86efac;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
