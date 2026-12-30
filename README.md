@@ -1,6 +1,9 @@
 # 🌌 my-universe
 
 ### An Experimental Interactive 3D Universe
+<p align="center">
+  <img src="screenshots/universe.png" width="900" alt="my-universe interactive 3D experience" />
+</p>
 
 What if interacting with a digital environment could feel more natural, intuitive, and immersive?
 
