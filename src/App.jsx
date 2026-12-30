@@ -11,10 +11,10 @@ import {
   useThree,
 } from '@react-three/fiber';
 
-import HandTracker from './HandTracker';
-import CosmicBackground from './CosmicBackground';
-import PlanetInteraction from './PlanetInteraction';
-import PlanetEnvironment from './PlanetEnvironment';
+import HandTracker from './HandTracker.jsx';
+import CosmicBackground from './CosmicBackground.jsx';
+import PlanetInteraction from './PlanetInteraction.jsx';
+import PlanetEnvironment from './PlanetEnvironment.jsx';
 
 /* =================================
    SHARED SHADERS
